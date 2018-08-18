@@ -21,3 +21,5 @@ API访问地址： https://uapi.coins95.com
 |Timestamp|时间戳，时区Asia/Shanghai 格式：uuuu-MM-dd'T'HH:mm:ss，在请求时会校验时间戳，目前设置20秒内有效。|
 |Sign|签名|
 |Content-Type|application/json|
+
+消息内容：以HTTPS请求的方式进行相互之间通信，作为参数使用的数据包均以JSON格式进行内容的定义，使用UTF-8的编码方式。为了避免类型错误带来的异常影响，所有数值都是字符型。
