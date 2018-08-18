@@ -15,10 +15,9 @@ API访问地址： https://uapi.coins95.com
 |---|---|
 |IP|系统地址(可以为域名或者IP)|
 |Port|端口|
-|header|请求参数
-|||
-|||
-|||
-|||
-|||
-|||
+|Header 请求参数：
+|AccessKey|访问key,通过官方网站获取|
+|Version|版本号,目前默认为1.0|
+|Timestamp|时间戳，时区Asia/Shanghai 格式：uuuu-MM-dd'T'HH:mm:ss，在请求时会校验时间戳，目前设置20秒内有效。|
+|Sign|签名|
+|Content-Type|application/json|
