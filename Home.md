@@ -25,7 +25,7 @@ API访问地址： https://uapi.coins95.com
 <td>端口</td>
 </tr>
 <tr>
-<td colspan="2">Header 请求参数：</td>
+<td colspan="2"><b>Header 请求参数：</b></td>
 </tr>
 <tr>
 <td>AccessKey</td>
