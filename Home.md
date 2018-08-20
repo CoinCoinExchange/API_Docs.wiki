@@ -11,15 +11,42 @@
 
 API访问地址： https://uapi.coins95.com
 
-|参数|说明
-|---|---|
-|IP|系统地址(可以为域名或者IP)|
-|Port|端口|
-|Header 请求参数：
-|AccessKey|访问key,通过官方网站获取|
-|Version|版本号,目前默认为1.0|
-|Timestamp|时间戳，时区Asia/Shanghai 格式：uuuu-MM-dd'T'HH:mm:ss，在请求时会校验时间戳，目前设置20秒内有效。|
-|Sign|签名|
-|Content-Type|application/json|
+<table>
+<tr>
+<th>参数</th>
+<th>说明</th>
+</tr>
+<tr>
+<td>IP</td>
+<td>系统地址(可以为域名或者IP)</td>
+</tr>
+<tr>
+<td>Port</td>
+<td>端口</td>
+</tr>
+<tr>
+<td colspan="2">Header 请求参数：</td>
+</tr>
+<tr>
+<td>AccessKey</td>
+<td>访问key,通过官方网站获取</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>版本号,目前默认为1.0</td>
+</tr>
+<tr>
+<td>Timestamp</td>
+<td>时间戳，时区Asia/Shanghai 格式：uuuu-MM-dd'T'HH:mm:ss，在请求时会校验时间戳，目前设置20秒内有效。</td>
+</tr>
+<tr>
+<td>Sign</td>
+<td>签名</td>
+</tr>
+<tr>
+<td>Content-Type</td>
+<td>application/json</td>
+</tr>
+</table>
 
 消息内容：以HTTPS请求的方式进行相互之间通信，作为参数使用的数据包均以JSON格式进行内容的定义，使用UTF-8的编码方式。为了避免类型错误带来的异常影响，所有数值都是字符型。
